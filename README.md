@@ -48,12 +48,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/jainadwita/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/jainadwita/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/jainadwita/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/jainadwita/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/jainadwita/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/jainadwita/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [3360-stone-removal-game](https://github.com/jainadwita/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/jainadwita/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -182,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/jainadwita/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/jainadwita/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
