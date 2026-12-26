@@ -1,14 +1,18 @@
 class Solution {
     public int maxProfit(int[] prices) {
-        int currentSum = 0;
-        int maxSum = 0;      // 0 because "no transaction" is allowed here
-
-        for (int i = 1; i < prices.length; i++) {
-            int diff = prices[i] - prices[i - 1];
-            currentSum = Math.max(diff, currentSum + diff);
-            maxSum = Math.max(maxSum, currentSum);
+        int n = prices.length-1;
+        int right = n;
+        int profit = 0;
+        for(int mid = n; mid>=0; mid--){
+            if(prices[mid]>prices[right]){
+                right = mid;
+            }
+            else{
+                if(prices[right]-prices[mid]>profit){
+                    profit = prices[right]-prices[mid];
+                }
+            }
         }
-
-        return maxSum;
+        return profit;
     }
 }
