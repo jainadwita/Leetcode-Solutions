@@ -1,19 +1,35 @@
 class Solution {
     public int numSubarrayProductLessThanK(int[] nums, int k) {
         int n = nums.length;
+        int left = 0;
+        int winP = 1;
         int count = 0;
+        int right = 0;
 
-        for (int i = 0; i < n; i++) {
-            long product = 1;
+        while(left<n){
 
-            for (int j = i; j < n; j++) {
-                product *= nums[j];
+            if(right == n){
+                winP = 1;
+                left++;
+                right = left;
+                if (left == n) break;
+            }
 
-                if (product >= k) break;   // longer subarrays can't be valid
+            winP *= nums[right];
+
+            if(winP<k){
+                right++;
                 count++;
+            } 
+            else{
+                winP = 1;
+                left++;
+                right = left;
+
             }
         }
 
         return count;
+
     }
 }
